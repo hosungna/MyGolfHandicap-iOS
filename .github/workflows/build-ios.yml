@@ -7,14 +7,7 @@ on:
 
 jobs:
   build:
-    # macOS hosted-runner capacity can be constrained; try the arm64 and Intel pools in parallel.
-    # Any one of them passing is the compile gate (fail-fast is off so one runner shortage
-    # cannot hide a real build error).
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [macos-latest, macos-15, macos-26-intel]
-    runs-on: ${{ matrix.os }}
+    runs-on: macos-latest
     timeout-minutes: 45
 
     steps:
