@@ -13,6 +13,7 @@ struct ContentView: View {
     @State private var par = "72"
     @State private var error = ""
     @State private var courseMenuExpanded = false
+    @State private var suppressCourseAutoOpen = false
     @State private var showDatePicker = false
     @State private var pickedDate = Date()
 
@@ -47,6 +48,7 @@ struct ContentView: View {
                             coursePicker
                             ManualCourseBox(accentColor: Theme.mastersGreen) { saved in
                                 store.upsertCourse(saved)
+                                suppressCourseAutoOpen = true
                                 course = saved.name
                                 rating = Self.ratingText(saved.rating)
                                 slope = "\(saved.slope)"
@@ -216,7 +218,11 @@ struct ContentView: View {
                     .textInputAutocapitalization(.words)
                     .autocorrectionDisabled()
                     .onChange(of: course) { _ in
-                        courseMenuExpanded = true
+                        if suppressCourseAutoOpen {
+                            suppressCourseAutoOpen = false
+                        } else {
+                            courseMenuExpanded = true
+                        }
                     }
                 Button {
                     courseMenuExpanded.toggle()
@@ -238,6 +244,7 @@ struct ContentView: View {
                     LazyVStack(alignment: .leading, spacing: 0) {
                         ForEach(filteredCourses) { preset in
                             Button {
+                                suppressCourseAutoOpen = true
                                 course = preset.name
                                 rating = Self.ratingText(preset.rating)
                                 slope = "\(preset.slope)"
@@ -356,6 +363,7 @@ struct ContentView: View {
             store.upsertCourse(SavedCourse(name: cleanCourse, rating: r!, slope: sl!))
         }
         date = ""
+        suppressCourseAutoOpen = true
         course = ""
         score = ""
         rating = ""
