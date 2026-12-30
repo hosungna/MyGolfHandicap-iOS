@@ -1,0 +1,395 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01A1D42ED2DD1B6AD29047D4 /* AdsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 954F965B11DEC28A7E778EBB /* AdsManager.swift */; };
+		9B3BB49DC670E778F75AB277 /* BannerAdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 967960F4A76D21A35EF850FD /* BannerAdView.swift */; };
+		14D97CB4B8562AB7F894BFB5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE12D3AAB2136136E3C1D153 /* ContentView.swift */; };
+		62AF9D9405D43953817C4CCF /* CourseHandicapBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11B8D93AE5C3CEEA6A53C193 /* CourseHandicapBanner.swift */; };
+		203FD9F6D33885A615A7E5EB /* Courses.swift in Sources */ = {isa = PBXBuildFile; fileRef = 446C839F07B057C496DEFD29 /* Courses.swift */; };
+		444EA9EE508DD50028C4A4A3 /* DateUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD7A9269FBD40B365F2BF78 /* DateUtils.swift */; };
+		30EA8272F51051868AEC4F5C /* ManualCourseBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BFA4036E5CA5D9C6DBC2378 /* ManualCourseBox.swift */; };
+		6F758CC82C1368C3B6967108 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30F9D7B29A3A5545C5E2D876 /* Models.swift */; };
+		42EF35E94B198DDC9DC97BD2 /* MyGolfHandicapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21054C9B76FDA4A9F72CC11E /* MyGolfHandicapApp.swift */; };
+		95D285C28B792A1A91650496 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5CEED345A649B08C80F5018 /* Persistence.swift */; };
+		BA6ECDA820F23578FB25C644 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D99F9EEC894D29DCB089742 /* Theme.swift */; };
+		59AEEF5224021304D66E9ADC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D2DA3122FBC350EAD9151AB8 /* Assets.xcassets */; };
+		CB5F2C37CD915C8C158EAFFE /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 498F791A19AA1CC296961E0D /* GoogleMobileAds */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		123E8FA6D1AF215F7786EFF7 /* MyGolfHandicap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyGolfHandicap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2DA3122FBC350EAD9151AB8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		954F965B11DEC28A7E778EBB /* AdsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsManager.swift; sourceTree = "<group>"; };
+		967960F4A76D21A35EF850FD /* BannerAdView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BannerAdView.swift; sourceTree = "<group>"; };
+		DE12D3AAB2136136E3C1D153 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		11B8D93AE5C3CEEA6A53C193 /* CourseHandicapBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseHandicapBanner.swift; sourceTree = "<group>"; };
+		446C839F07B057C496DEFD29 /* Courses.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Courses.swift; sourceTree = "<group>"; };
+		8BD7A9269FBD40B365F2BF78 /* DateUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateUtils.swift; sourceTree = "<group>"; };
+		6BFA4036E5CA5D9C6DBC2378 /* ManualCourseBox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualCourseBox.swift; sourceTree = "<group>"; };
+		30F9D7B29A3A5545C5E2D876 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		21054C9B76FDA4A9F72CC11E /* MyGolfHandicapApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyGolfHandicapApp.swift; sourceTree = "<group>"; };
+		F5CEED345A649B08C80F5018 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		8D99F9EEC894D29DCB089742 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		4065792BB75F38CDBF90E61D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		26A58DAAF25E696B04DAB006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB5F2C37CD915C8C158EAFFE /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		432EF4D8C5D386A34EE4E298 = {
+			isa = PBXGroup;
+			children = (
+				50DEF2F8DF5F85CACCF8DDFF /* MyGolfHandicap */,
+				8105A787295B97B45A8CDD11 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8105A787295B97B45A8CDD11 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				123E8FA6D1AF215F7786EFF7 /* MyGolfHandicap.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		50DEF2F8DF5F85CACCF8DDFF /* MyGolfHandicap */ = {
+			isa = PBXGroup;
+			children = (
+				954F965B11DEC28A7E778EBB /* AdsManager.swift */,
+				967960F4A76D21A35EF850FD /* BannerAdView.swift */,
+				DE12D3AAB2136136E3C1D153 /* ContentView.swift */,
+				11B8D93AE5C3CEEA6A53C193 /* CourseHandicapBanner.swift */,
+				446C839F07B057C496DEFD29 /* Courses.swift */,
+				8BD7A9269FBD40B365F2BF78 /* DateUtils.swift */,
+				6BFA4036E5CA5D9C6DBC2378 /* ManualCourseBox.swift */,
+				30F9D7B29A3A5545C5E2D876 /* Models.swift */,
+				21054C9B76FDA4A9F72CC11E /* MyGolfHandicapApp.swift */,
+				F5CEED345A649B08C80F5018 /* Persistence.swift */,
+				8D99F9EEC894D29DCB089742 /* Theme.swift */,
+				D2DA3122FBC350EAD9151AB8 /* Assets.xcassets */,
+				4065792BB75F38CDBF90E61D /* Info.plist */,
+			);
+			path = MyGolfHandicap;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		26FB35871E619ADA65F9ABBE /* MyGolfHandicap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5222199A4819EDFA47C08C02 /* Build configuration list for PBXNativeTarget "MyGolfHandicap" */;
+			buildPhases = (
+				728A1751B77824BC56123BE2 /* Sources */,
+				26A58DAAF25E696B04DAB006 /* Frameworks */,
+				7A149CF74776CA6A4D5F2BD3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MyGolfHandicap;
+			packageProductDependencies = (
+				498F791A19AA1CC296961E0D /* GoogleMobileAds */,
+			);
+			productName = MyGolfHandicap;
+			productReference = 123E8FA6D1AF215F7786EFF7 /* MyGolfHandicap.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		23C62FD48345ECA49FCE7AA0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					26FB35871E619ADA65F9ABBE = {
+						CreatedOnToolsVersion = 15.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B6FAB798AC5F737ED9B4E334 /* Build configuration list for PBXProject "MyGolfHandicap" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 432EF4D8C5D386A34EE4E298;
+			productRefGroup = 8105A787295B97B45A8CDD11 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				26FB35871E619ADA65F9ABBE /* MyGolfHandicap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7A149CF74776CA6A4D5F2BD3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59AEEF5224021304D66E9ADC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		728A1751B77824BC56123BE2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01A1D42ED2DD1B6AD29047D4 /* AdsManager.swift in Sources */,
+				9B3BB49DC670E778F75AB277 /* BannerAdView.swift in Sources */,
+				14D97CB4B8562AB7F894BFB5 /* ContentView.swift in Sources */,
+				62AF9D9405D43953817C4CCF /* CourseHandicapBanner.swift in Sources */,
+				203FD9F6D33885A615A7E5EB /* Courses.swift in Sources */,
+				444EA9EE508DD50028C4A4A3 /* DateUtils.swift in Sources */,
+				30EA8272F51051868AEC4F5C /* ManualCourseBox.swift in Sources */,
+				6F758CC82C1368C3B6967108 /* Models.swift in Sources */,
+				42EF35E94B198DDC9DC97BD2 /* MyGolfHandicapApp.swift in Sources */,
+				95D285C28B792A1A91650496 /* Persistence.swift in Sources */,
+				BA6ECDA820F23578FB25C644 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		ACDB96DA02DC38A0B91D5408 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		178B2A0336BB00104B8B2690 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9B3879CEE330C86081FA0F24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MyGolfHandicap/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hosungna.golfhandicap;
+				PRODUCT_NAME = MyGolfHandicap;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2DFD2DCB7EC1F821D9580D89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MyGolfHandicap/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hosungna.golfhandicap;
+				PRODUCT_NAME = MyGolfHandicap;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B6FAB798AC5F737ED9B4E334 /* Build configuration list for PBXProject "MyGolfHandicap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACDB96DA02DC38A0B91D5408 /* Debug */,
+				178B2A0336BB00104B8B2690 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5222199A4819EDFA47C08C02 /* Build configuration list for PBXNativeTarget "MyGolfHandicap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9B3879CEE330C86081FA0F24 /* Debug */,
+				2DFD2DCB7EC1F821D9580D89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4412EA7AEF5FD96B12EB22C9 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		498F791A19AA1CC296961E0D /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4412EA7AEF5FD96B12EB22C9 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = 23C62FD48345ECA49FCE7AA0 /* Project object */;
+}
