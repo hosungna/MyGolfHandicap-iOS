@@ -135,6 +135,9 @@
 				Base,
 			);
 			mainGroup = 432EF4D8C5D386A34EE4E298;
+			packageReferences = (
+				4412EA7AEF5FD96B12EB22C9 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
 			productRefGroup = 8105A787295B97B45A8CDD11 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
