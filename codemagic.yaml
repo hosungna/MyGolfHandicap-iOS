@@ -1,39 +1,5 @@
 workflows:
   ios-simulator-build:
-    name: iOS Simulator build (compile check)
-    instance_type: mac_mini_m2
-    max_build_duration: 60
-    environment:
-      xcode: latest
-      vars:
-        XCODE_PROJECT: "MyGolfHandicap.xcodeproj"
-        XCODE_SCHEME: "MyGolfHandicap"
-    scripts:
-      - name: Show Xcode version
-        script: xcodebuild -version
-      - name: Resolve Swift packages
-        script: |
-          set -o pipefail
-          xcodebuild -resolvePackageDependencies \
-            -project "$XCODE_PROJECT" \
-            -scheme "$XCODE_SCHEME" \
-            -clonedSourcePackagesDirPath SourcePackages
-      - name: Build for iOS Simulator
-        script: |
-          set -o pipefail
-          xcodebuild -project "$XCODE_PROJECT" \
-            -scheme "$XCODE_SCHEME" \
-            -configuration Debug \
-            -destination 'generic/platform=iOS Simulator' \
-            -derivedDataPath build \
-            -clonedSourcePackagesDirPath SourcePackages \
-            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
-            build | tee xcodebuild.log
-    artifacts:
-      - xcodebuild.log
-      - build/Build/Products/Debug-iphonesimulator/MyGolfHandicap.app
-
-  ios-release:
     name: iOS Release -> TestFlight
     instance_type: mac_mini_m2
     max_build_duration: 120
@@ -69,3 +35,37 @@ workflows:
         auth: integration
         submit_to_testflight: true
         submit_to_app_store: false
+
+  ios-compile-check:
+    name: iOS Simulator build (compile check)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+      vars:
+        XCODE_PROJECT: "MyGolfHandicap.xcodeproj"
+        XCODE_SCHEME: "MyGolfHandicap"
+    scripts:
+      - name: Show Xcode version
+        script: xcodebuild -version
+      - name: Resolve Swift packages
+        script: |
+          set -o pipefail
+          xcodebuild -resolvePackageDependencies \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -clonedSourcePackagesDirPath SourcePackages
+      - name: Build for iOS Simulator
+        script: |
+          set -o pipefail
+          xcodebuild -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            -clonedSourcePackagesDirPath SourcePackages \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build | tee xcodebuild.log
+    artifacts:
+      - xcodebuild.log
+      - build/Build/Products/Debug-iphonesimulator/MyGolfHandicap.app
